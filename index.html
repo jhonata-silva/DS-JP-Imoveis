@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Design System - João Pedro Corretor de Imóveis</title>
+    <meta
+      name="description"
+      content="Design system visual para a marca pessoal de João Pedro, corretor de imóveis."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar" aria-label="Navegação principal">
+      <a class="brand-mark" href="#inicio" aria-label="Voltar ao início">
+        <span class="brand-symbol">JP</span>
+        <span>
+          <strong>João Pedro</strong>
+          <small>Corretor de Imóveis</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Seções do design system">
+        <a href="#cores">Cores</a>
+        <a href="#fontes">Fontes</a>
+        <a href="#tipografia">Tipografia</a>
+        <a href="#formularios">Formulários</a>
+        <a href="#aplicacao">Aplicação</a>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero-section">
+        <div class="hero-copy">
+          <p class="eyebrow">Design system de marca pessoal</p>
+          <h1>João Pedro, corretor de imóveis</h1>
+          <p class="hero-lede">
+            Um sistema visual para comunicar confiança, clareza financeira e
+            orientação consultiva sem parecer uma imobiliária. A base foi
+            extraída dos criativos existentes: azul-marinho profundo, azul
+            elétrico, branco de alto contraste e linhas de arquitetura.
+          </p>
+          <div class="hero-actions" aria-label="Ações rápidas">
+            <a class="button primary" href="#tipografia">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 7h16M4 12h10M4 17h7" />
+              </svg>
+              Ver padrões
+            </a>
+            <a class="button secondary" href="#formularios">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 7h8M8 12h8M8 17h5M5 4h14v16H5z" />
+              </svg>
+              Modelos de formulário
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-preview" aria-label="Resumo visual da marca">
+          <div class="preview-frame">
+            <div class="blueprint-lines" aria-hidden="true"></div>
+            <p class="preview-label">Tom de voz</p>
+            <h2>Comprar imóvel sem depender de tentativa e erro.</h2>
+            <p>
+              Conteúdo direto, promessa clara e orientação de especialista para
+              quem está saindo do aluguel ou comprando o primeiro imóvel.
+            </p>
+            <div class="preview-stats">
+              <span>Confiança</span>
+              <span>Crédito</span>
+              <span>Primeiro imóvel</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section-band dark">
+        <div class="section-heading">
+          <p class="eyebrow">Criativos analisados</p>
+          <h2>Base visual do cliente</h2>
+          <p>
+            Os materiais atuais usam uma estética de blueprint imobiliário:
+            fundo noturno, texto forte, acento azul vibrante e elementos de
+            planta baixa ou imóveis iluminados.
+          </p>
+        </div>
+        <div class="creative-grid">
+          <figure>
+            <img
+              src="assets/criativos/criativo-renda.webp"
+              alt="Criativo com chamada sobre não precisar ganhar R$ 5.000 para comprar um imóvel"
+            />
+            <figcaption>Fundo técnico + promessa financeira</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/criativos/criativo-aluguel.webp"
+              alt="Criativo com chamada sobre o maior erro de quem quer sair do aluguel"
+            />
+            <figcaption>Headline condensada + azul em palavra-chave</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/criativos/criativo-banco.webp"
+              alt="Criativo sobre banco não reprovar apenas por renda"
+            />
+            <figcaption>Imagem de imóvel + CTA visual forte</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/criativos/criativo-investimento.webp"
+              alt="Criativo sobre o que R$ 1.000 representam para você"
+            />
+            <figcaption>Conteúdo educativo em blocos comparativos</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section-band" id="cores">
+        <div class="section-heading">
+          <p class="eyebrow">Paleta principal</p>
+          <h2>Cores da marca</h2>
+          <p>
+            A paleta mantém o azul dos criativos, mas adiciona neutros claros e
+            um acento champagne para materiais de alto padrão. Assim a marca
+            funciona tanto em posts escuros quanto em landing pages e
+            formulários claros.
+          </p>
+        </div>
+
+        <div class="color-grid" aria-label="Paleta de cores">
+          <button class="color-token dark-token" data-copy="#000A1E">
+            <span style="background:#000A1E"></span>
+            <strong>Midnight JP</strong>
+            <small>#000A1E</small>
+            <em>Fundo premium, hero e peças sociais</em>
+          </button>
+          <button class="color-token dark-token" data-copy="#001B3F">
+            <span style="background:#001B3F"></span>
+            <strong>Navy Planta</strong>
+            <small>#001B3F</small>
+            <em>Áreas escuras, rodapés e overlays</em>
+          </button>
+          <button class="color-token dark-token" data-copy="#063B72">
+            <span style="background:#063B72"></span>
+            <strong>Blueprint</strong>
+            <small>#063B72</small>
+            <em>Linhas técnicas e blocos de suporte</em>
+          </button>
+          <button class="color-token" data-copy="#18A8FF">
+            <span style="background:#18A8FF"></span>
+            <strong>Azul Elétrico</strong>
+            <small>#18A8FF</small>
+            <em>CTA, destaques e links importantes</em>
+          </button>
+          <button class="color-token" data-copy="#8FD0FF">
+            <span style="background:#8FD0FF"></span>
+            <strong>Azul Luz</strong>
+            <small>#8FD0FF</small>
+            <em>Hover, ilustrações e fundos suaves</em>
+          </button>
+          <button class="color-token" data-copy="#C8A661">
+            <span style="background:#C8A661"></span>
+            <strong>Champagne</strong>
+            <small>#C8A661</small>
+            <em>Acento premium, selos e imóveis de alto padrão</em>
+          </button>
+          <button class="color-token" data-copy="#F6F8FB">
+            <span style="background:#F6F8FB"></span>
+            <strong>Paper</strong>
+            <small>#F6F8FB</small>
+            <em>Landing pages e fundos de formulário</em>
+          </button>
+          <button class="color-token" data-copy="#0A1020">
+            <span style="background:#0A1020"></span>
+            <strong>Ink</strong>
+            <small>#0A1020</small>
+            <em>Texto principal em fundos claros</em>
+          </button>
+        </div>
+
+        <div class="semantic-row">
+          <div>
+            <strong>Sucesso</strong>
+            <span class="semantic-chip success">#2BB673</span>
+          </div>
+          <div>
+            <strong>Aviso</strong>
+            <span class="semantic-chip warning">#E4A11B</span>
+          </div>
+          <div>
+            <strong>Erro</strong>
+            <span class="semantic-chip danger">#D64545</span>
+          </div>
+          <div>
+            <strong>Borda</strong>
+            <span class="semantic-chip border">#C6D4E8</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band soft">
+        <div class="section-heading">
+          <p class="eyebrow">Degradês</p>
+          <h2>Combinações prontas</h2>
+          <p>
+            Use os degradês como fundo de hero, cards de prova social, faixas de
+            chamada e peças sociais. O azul elétrico deve aparecer como ponto de
+            atenção, não como banho de cor em toda a tela.
+          </p>
+        </div>
+
+        <div class="gradient-grid">
+          <article class="gradient-card">
+            <div class="gradient-sample signature"></div>
+            <h3>Assinatura escura</h3>
+            <p>Para hero, posts e materiais de crédito imobiliário.</p>
+            <code>linear-gradient(135deg, #000A1E 0%, #001B3F 58%, #126EC1 100%)</code>
+          </article>
+          <article class="gradient-card">
+            <div class="gradient-sample cta"></div>
+            <h3>CTA elétrico</h3>
+            <p>Para botões, links de WhatsApp e chamadas de conversão.</p>
+            <code>linear-gradient(135deg, #0077D9 0%, #18A8FF 48%, #8FD0FF 100%)</code>
+          </article>
+          <article class="gradient-card">
+            <div class="gradient-sample premium"></div>
+            <h3>Premium discreto</h3>
+            <p>Para imóveis de maior valor, consultoria e provas de autoridade.</p>
+            <code>linear-gradient(135deg, #020617 0%, #0B1F44 64%, #C8A661 100%)</code>
+          </article>
+          <article class="gradient-card">
+            <div class="gradient-sample form"></div>
+            <h3>Formulário claro</h3>
+            <p>Para LPs de captação, simulação e diagnóstico.</p>
+            <code>linear-gradient(180deg, #FFFFFF 0%, #F6F8FB 56%, #EAF4FF 100%)</code>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band" id="fontes">
+        <div class="section-heading">
+          <p class="eyebrow">Fontes recomendadas</p>
+          <h2>Combinações de tipografia</h2>
+          <p>
+            A comunicação do João Pedro precisa parecer especialista e direta.
+            A fonte condensada sustenta as chamadas de impacto; a fonte de texto
+            garante leitura em landing pages, formulários e WhatsApp.
+          </p>
+        </div>
+
+        <div class="font-grid">
+          <article class="font-card">
+            <p class="font-tag">Principal para anúncios</p>
+            <h3 class="font-anton">Anton</h3>
+            <p class="font-manrope">
+              Combine com Manrope para textos explicativos. Boa para headlines
+              curtas, números grandes e promessas como "Saia do aluguel".
+            </p>
+          </article>
+          <article class="font-card">
+            <p class="font-tag">Landing page moderna</p>
+            <h3 class="font-sora">Sora</h3>
+            <p class="font-manrope">
+              Combine com Manrope. Passa tecnologia, crédito e precisão sem
+              perder proximidade.
+            </p>
+          </article>
+          <article class="font-card">
+            <p class="font-tag">Campanhas comerciais</p>
+            <h3 class="font-bebas">Bebas Neue</h3>
+            <p class="font-montserrat">
+              Combine com Montserrat. Funciona bem em criativos quadrados,
+              reels covers e banners.
+            </p>
+          </article>
+          <article class="font-card">
+            <p class="font-tag">Alto padrão</p>
+            <h3 class="font-playfair">Playfair Display</h3>
+            <p class="font-dm">
+              Combine com DM Sans. Use apenas quando o imóvel, público ou
+              campanha pedir mais sofisticação.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band dark" id="tipografia">
+        <div class="section-heading">
+          <p class="eyebrow">Escala tipográfica</p>
+          <h2>Padrão para landing pages</h2>
+          <p>
+            A landing page deve ter hierarquia clara, sem disputar com o
+            formulário. O maior peso fica na promessa principal; textos longos
+            ficam em Manrope ou Sora para leitura rápida.
+          </p>
+        </div>
+
+        <div class="type-layout">
+          <div class="type-specimen">
+            <span class="type-label">Hero H1 - desktop 64px, mobile 36px</span>
+            <h3>Financie seu primeiro imóvel com orientação de ponta a ponta.</h3>
+            <p>
+              Um especialista para analisar seu momento, explicar o caminho do
+              crédito e evitar decisões caras antes da proposta.
+            </p>
+          </div>
+
+          <div class="type-table" role="table" aria-label="Escala tipográfica para landing pages">
+            <div role="row">
+              <strong role="cell">Uso</strong>
+              <strong role="cell">Desktop</strong>
+              <strong role="cell">Mobile</strong>
+              <strong role="cell">Peso</strong>
+            </div>
+            <div role="row">
+              <span role="cell">Hero H1</span>
+              <span role="cell">64/72</span>
+              <span role="cell">36/42</span>
+              <span role="cell">800</span>
+            </div>
+            <div role="row">
+              <span role="cell">H2 seção</span>
+              <span role="cell">40/48</span>
+              <span role="cell">28/34</span>
+              <span role="cell">750</span>
+            </div>
+            <div role="row">
+              <span role="cell">H3 bloco</span>
+              <span role="cell">28/36</span>
+              <span role="cell">22/30</span>
+              <span role="cell">700</span>
+            </div>
+            <div role="row">
+              <span role="cell">Texto grande</span>
+              <span role="cell">20/32</span>
+              <span role="cell">18/28</span>
+              <span role="cell">400</span>
+            </div>
+            <div role="row">
+              <span role="cell">Corpo</span>
+              <span role="cell">16/26</span>
+              <span role="cell">16/25</span>
+              <span role="cell">400</span>
+            </div>
+            <div role="row">
+              <span role="cell">Label/form</span>
+              <span role="cell">14/20</span>
+              <span role="cell">14/20</span>
+              <span role="cell">650</span>
+            </div>
+            <div role="row">
+              <span role="cell">Botão</span>
+              <span role="cell">16/20</span>
+              <span role="cell">16/20</span>
+              <span role="cell">750</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="creative-type">
+          <h3>Padrão para criativos 1440 x 1440</h3>
+          <div class="creative-type-grid">
+            <div>
+              <strong>Headline</strong>
+              <span>112px a 132px</span>
+              <p>Anton ou Bebas Neue, caixa alta, linhas curtas.</p>
+            </div>
+            <div>
+              <strong>Destaque financeiro</strong>
+              <span>148px a 188px</span>
+              <p>Azul elétrico, números grandes e contraste alto.</p>
+            </div>
+            <div>
+              <strong>Subtexto</strong>
+              <span>42px a 56px</span>
+              <p>Manrope ou Montserrat, com uma palavra em azul.</p>
+            </div>
+            <div>
+              <strong>Assinatura</strong>
+              <span>24px a 32px</span>
+              <p>Nome, função e CRECI quando houver necessidade legal.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band" id="formularios">
+        <div class="section-heading">
+          <p class="eyebrow">Captação de leads</p>
+          <h2>Modelos de formulário</h2>
+          <p>
+            Formulários para corretor pessoal devem ser curtos, objetivos e
+            orientados para conversa. A primeira conversão ideal é WhatsApp ou
+            diagnóstico, não um cadastro longo de imobiliária.
+          </p>
+        </div>
+
+        <div class="forms-grid">
+          <article class="form-template">
+            <div class="form-copy">
+              <p class="form-kicker">Modelo 01</p>
+              <h3>Diagnóstico de crédito</h3>
+              <p>
+                Melhor para tráfego frio e pessoas inseguras sobre renda,
+                entrada e aprovação bancária.
+              </p>
+            </div>
+            <form>
+              <label>
+                Nome completo
+                <input type="text" placeholder="Seu nome" />
+              </label>
+              <label>
+                WhatsApp
+                <input type="tel" placeholder="(00) 00000-0000" />
+              </label>
+              <label>
+                Objetivo
+                <select>
+                  <option>Sair do aluguel</option>
+                  <option>Comprar primeiro imóvel</option>
+                  <option>Investir em imóvel</option>
+                </select>
+              </label>
+              <button type="button" class="button primary full">Quero meu diagnóstico</button>
+            </form>
+          </article>
+
+          <article class="form-template dark-form">
+            <div class="form-copy">
+              <p class="form-kicker">Modelo 02</p>
+              <h3>Pré-atendimento consultivo</h3>
+              <p>
+                Melhor para landing page com imóveis, simulação e público mais
+                próximo da decisão.
+              </p>
+            </div>
+            <form>
+              <label>
+                Faixa de valor do imóvel
+                <select>
+                  <option>Até R$ 250 mil</option>
+                  <option>R$ 250 mil a R$ 450 mil</option>
+                  <option>Acima de R$ 450 mil</option>
+                </select>
+              </label>
+              <label>
+                Entrada disponível
+                <select>
+                  <option>Ainda não sei</option>
+                  <option>Tenho até R$ 20 mil</option>
+                  <option>Tenho mais de R$ 20 mil</option>
+                </select>
+              </label>
+              <label>
+                Melhor horário para falar
+                <input type="text" placeholder="Manhã, tarde ou noite" />
+              </label>
+              <button type="button" class="button glow full">Receber orientação</button>
+            </form>
+          </article>
+        </div>
+
+        <div class="form-rules">
+          <h3>Regras rápidas</h3>
+          <ul>
+            <li>Use no máximo 3 campos antes do primeiro contato.</li>
+            <li>Campo de telefone sempre com label visível e exemplo de formato.</li>
+            <li>CTA deve prometer uma conversa ou diagnóstico, não apenas "enviar".</li>
+            <li>Evite pedir renda, CPF ou dados sensíveis no primeiro formulário.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section-band soft" id="aplicacao">
+        <div class="section-heading">
+          <p class="eyebrow">Exemplo aplicado</p>
+          <h2>Landing page base</h2>
+          <p>
+            Uma estrutura inicial para campanhas de primeiro imóvel, saída do
+            aluguel ou simulação de crédito.
+          </p>
+        </div>
+
+        <div class="landing-example">
+          <div class="landing-hero">
+            <div>
+              <p class="eyebrow">Primeiro imóvel com clareza</p>
+              <h3>Descubra se você está pronto para comprar sem comprometer sua renda.</h3>
+              <p>
+                João Pedro analisa seu momento, explica o caminho do
+                financiamento e mostra os próximos passos com linguagem simples.
+              </p>
+              <a class="button primary" href="#formularios">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+                Fazer diagnóstico
+              </a>
+            </div>
+            <div class="landing-proof">
+              <strong>3 passos</strong>
+              <span>Análise do momento</span>
+              <span>Orientação de crédito</span>
+              <span>Plano para proposta</span>
+            </div>
+          </div>
+
+          <div class="component-row">
+            <article>
+              <span class="icon-line" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3zM9 20v-6h6v6" /></svg>
+              </span>
+              <h4>Primeiro imóvel</h4>
+              <p>Conteúdo educativo, foco em segurança e decisão sem pressa.</p>
+            </article>
+            <article>
+              <span class="icon-line" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 18h16M7 15V6h10v9M9 9h6M9 12h6" /></svg>
+              </span>
+              <h4>Financiamento</h4>
+              <p>Explicação de renda, entrada, score e aprovação bancária.</p>
+            </article>
+            <article>
+              <span class="icon-line" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 19V5M5 19h14M8 16l3-3 3 2 5-7" /></svg>
+              </span>
+              <h4>Investimento</h4>
+              <p>Tom mais racional, comparativos e visão de longo prazo.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band tokens">
+        <div class="section-heading">
+          <p class="eyebrow">CSS base</p>
+          <h2>Tokens para iniciar um projeto</h2>
+          <p>
+            Estes tokens podem virar variáveis globais em uma landing page,
+            formulário ou página de campanha.
+          </p>
+        </div>
+        <pre><code>:root {
+  --jp-midnight: #000A1E;
+  --jp-navy: #001B3F;
+  --jp-blueprint: #063B72;
+  --jp-electric: #18A8FF;
+  --jp-sky: #8FD0FF;
+  --jp-champagne: #C8A661;
+  --jp-paper: #F6F8FB;
+  --jp-ink: #0A1020;
+  --jp-border: #C6D4E8;
+
+  --font-display: "Anton", "Arial Narrow", sans-serif;
+  --font-heading: "Sora", "Inter", sans-serif;
+  --font-body: "Manrope", "Inter", sans-serif;
+}</code></pre>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <strong>João Pedro</strong>
+      <span>Design system para marca pessoal de corretor de imóveis</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
